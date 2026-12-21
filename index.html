@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAHRF | Maulana Azad Humanitarian Research Foundation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emerald: {
+              850: '#064e3b',
+              900: '#022c22',
+            },
+            gold: {
+              500: '#d97706',
+              600: '#b45309',
+            }
+          },
+          fontFamily: {
+            serif: ['Merriweather', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-stone-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Brand -->
+        <a href="#home" class="flex items-center space-x-3">
+          <div class="w-10 h-10 rounded-full bg-emerald-900 text-amber-400 flex items-center justify-center font-serif font-bold text-lg shadow">
+            M
+          </div>
+          <div>
+            <span class="block font-serif font-bold text-emerald-900 text-base sm:text-lg leading-tight">MAHRF</span>
+            <span class="hidden sm:block text-xs text-stone-500 tracking-wide uppercase">Public Charitable Trust • Est. 2013</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-stone-700">
+          <a href="#about" class="hover:text-emerald-900 transition">About Trust</a>
+          <a href="#maulana-azad" class="hover:text-emerald-900 transition">Maulana Azad</a>
+          <a href="#aims" class="hover:text-emerald-900 transition">Aims & Objects</a>
+          <a href="#discourse" class="text-amber-700 font-semibold hover:text-amber-800 transition">Journal: Discourse</a>
+          <a href="#trustees" class="hover:text-emerald-900 transition">Trustees</a>
+          <a href="#contact" class="px-4 py-2 rounded-md bg-emerald-900 text-white hover:bg-emerald-800 transition">Contact</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden p-2 rounded-md text-stone-700 hover:bg-stone-100" aria-label="Toggle Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium">
+      <a href="#about" class="block py-2 text-stone-700 hover:text-emerald-900">About Trust</a>
+      <a href="#maulana-azad" class="block py-2 text-stone-700 hover:text-emerald-900">Maulana Azad</a>
+      <a href="#aims" class="block py-2 text-stone-700 hover:text-emerald-900">Aims & Objects</a>
+      <a href="#discourse" class="block py-2 text-amber-700 font-semibold">Journal: Discourse</a>
+      <a href="#trustees" class="block py-2 text-stone-700 hover:text-emerald-900">Trustees</a>
+      <a href="#contact" class="block py-2 text-emerald-900 font-semibold">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-emerald-900 text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fbbf24_1px,transparent_1px)] [background-size:20px_20px]"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="max-w-3xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-semibold tracking-wider uppercase mb-5 border border-amber-400/30">
+          Areas of Function: Urban &amp; Rural • New Delhi
+        </span>
+        <h1 class="font-serif text-3xl sm:text-5xl font-bold leading-tight mb-6">
+          Maulana Azad Humanitarian Research Foundation
+        </h1>
+        <p class="text-emerald-100 text-base sm:text-lg leading-relaxed mb-8">
+          Dedicated to preserving the intellectual legacy of Maulana Abul Kalam Azad and promoting academic scholarship, secularism, national integration, education, and humanism through research and publications.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#discourse" class="px-6 py-3 rounded-md bg-amber-500 text-emerald-950 font-semibold hover:bg-amber-400 transition shadow-md">
+            Explore "Discourse" Journal
+          </a>
+          <a href="#about" class="px-6 py-3 rounded-md border border-emerald-400/50 text-white font-medium hover:bg-emerald-800 transition">
+            About the Foundation
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Journal Highlight: Discourse -->
+  <section id="discourse" class="py-16 bg-amber-50 border-b border-amber-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl shadow-sm border border-amber-200 overflow-hidden grid lg:grid-cols-5">
+        <div class="lg:col-span-3 p-8 sm:p-10">
+          <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3">
+            Upcoming Publication • Coming Soon
+          </span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-900 mb-4">
+            "Discourse" — Academic Research Journal
+          </h2>
+          <p class="text-stone-600 leading-relaxed mb-6">
+            The Maulana Azad Humanitarian Research Foundation (MAHRF) is planning to launch an academic research journal titled <strong>"Discourse"</strong> in the near future. The journal will provide a dedicated platform for scholars, researchers, and academicians to share their research and ideas on:
+          </p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-3 py-1 bg-stone-100 text-stone-700 text-sm rounded-md border border-stone-200">Education</span>
+            <span class="px-3 py-1 bg-stone-100 text-stone-700 text-sm rounded-md border border-stone-200">History</span>
+            <span class="px-3 py-1 bg-stone-100 text-stone-700 text-sm rounded-md border border-stone-200">Philosophy</span>
+            <span class="px-3 py-1 bg-stone-100 text-stone-700 text-sm rounded-md border border-stone-200">Culture</span>
+            <span class="px-3 py-1 bg-stone-100 text-stone-700 text-sm rounded-md border border-stone-200">Humanities</span>
+            <span class="px-3 py-1 bg-stone-100 text-stone-700 text-sm rounded-md border border-stone-200">Contemporary Issues</span>
+          </div>
+          <p class="text-sm text-stone-500">
+            Languages planned: <strong>Urdu, Hindi, English</strong>, and other languages.
+          </p>
+        </div>
+        <div class="lg:col-span-2 bg-emerald-900 text-white p-8 sm:p-10 flex flex-col justify-center">
+          <h3 class="font-serif text-xl font-bold text-amber-300 mb-3">Call for Scholars & Updates</h3>
+          <p class="text-emerald-100 text-sm leading-relaxed mb-6">
+            We will be updating this portal with submission guidelines, editorial board details, and downloadable PDF issues soon. For early inquiries or manuscript interest, please reach out to our office.
+          </p>
+          <a href="#contact" class="inline-block text-center px-5 py-2.5 rounded-md bg-amber-500 text-emerald-950 font-semibold text-sm hover:bg-amber-400 transition">
+            Contact Editorial Office
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Trust & Deed -->
+  <section id="about" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-amber-700 font-semibold text-sm uppercase tracking-wider">Public Charitable Trust</span>
+        <h2 class="font-serif text-3xl font-bold text-stone-900 mt-1 mb-4">About the Foundation</h2>
+        <p class="text-stone-600 leading-relaxed">
+          Established through a Deed of Public Charitable Trust executed at Delhi on the <strong>16th day of September, 2013</strong>, by <strong>Dr. Mohd. Anzar Alam (Ph.D.)</strong>, son of Late Mohd. Israil, residing at F-11/13, Street No. 6, Joga Bai Extension, Okhla, New Delhi – 110025.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="p-6 rounded-xl bg-stone-50 border border-stone-200">
+          <h3 class="font-serif text-lg font-bold text-emerald-900 mb-2">Registered Trust Office</h3>
+          <p class="text-stone-700 text-sm leading-relaxed">
+            <strong>Maulana Azad Humanitarian Research Foundation</strong><br>
+            R-38, Near Hari Masjid, Joga Bai Extn.,<br>
+            Okhla, New Delhi – 110025
+          </p>
+        </div>
+        <div class="p-6 rounded-xl bg-stone-50 border border-stone-200">
+          <h3 class="font-serif text-lg font-bold text-emerald-900 mb-2">Core Focus &amp; Reach</h3>
+          <p class="text-stone-700 text-sm leading-relaxed">
+            Operating across both <strong>Urban and Rural</strong> areas to foster academic research, multilingual publications (journals, books, newspapers, magazines, and periodicals), and public intellectual discourse.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aims & Objects -->
+  <section id="aims" class="py-16 sm:py-20 bg-stone-50 border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-amber-700 font-semibold text-sm uppercase tracking-wider">Mission &amp; Mandate</span>
+        <h2 class="font-serif text-3xl font-bold text-stone-900 mt-1">Aims &amp; Objects</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+        <div class="bg-white p-7 rounded-xl border border-stone-200 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-900 flex items-center justify-center font-serif font-bold mb-4">a</div>
+          <h3 class="font-serif text-lg font-bold text-stone-900 mb-3">Academic Programmes</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">
+            To organise and conduct memorial lectures, essay-writing competitions, debates, discussions, seminars, conferences, symposiums, and other academic programmes promoting awareness of the life, philosophy, literary works, and contributions of Maulana Abul Kalam Azad—particularly his ideals of secularism, national integration, education, and humanism.
+          </p>
+        </div>
+
+        <div class="bg-white p-7 rounded-xl border border-stone-200 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-900 flex items-center justify-center font-serif font-bold mb-4">b</div>
+          <h3 class="font-serif text-lg font-bold text-stone-900 mb-3">Research &amp; Publications</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">
+            To promote research, academic scholarship, and intellectual discourse through the publication of research journals, books, newspapers, magazines, and periodicals in Urdu, Hindi, English, and other languages, covering political science, history, education, philosophy, culture, humanities, social sciences, languages, and nation-building.
+          </p>
+        </div>
+
+        <div class="bg-white p-7 rounded-xl border border-stone-200 shadow-sm">
+          <div class="w-10 h-10 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center font-serif font-bold mb-4">★</div>
+          <h3 class="font-serif text-lg font-bold text-stone-900 mb-3">Core Objects</h3>
+          <p class="text-stone-600 text-sm leading-relaxed">
+            To promote awareness and understanding of the political, philosophical, and Islamic thought of Maulana Abul Kalam Azad, highlighting his invaluable contributions to Indian politics, secularism, national integration, education, and nation-building, while inspiring future generations through humanism, communal harmony, and intellectual progress.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Maulana Abul Kalam Azad -->
+  <section id="maulana-azad" class="py-16 sm:py-20 bg-white border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-4 bg-emerald-900 text-white p-8 rounded-2xl shadow-sm">
+          <p class="text-amber-300 text-xs uppercase tracking-widest font-semibold mb-2">Legacy &amp; Inspiration</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold mb-4">Maulana Abul Kalam Azad</h2>
+          <div class="space-y-3 text-sm text-emerald-100 border-t border-emerald-700 pt-4">
+            <p><strong class="text-white">Born:</strong> 11 November 1888, Mecca</p>
+            <p><strong class="text-white">Passed Away:</strong> 22 February 1958, New Delhi</p>
+            <p><strong class="text-white">Honour:</strong> Bharat Ratna (1992, posthumously)</p>
+            <p><strong class="text-white">Legacy Day:</strong> 11 Nov — National Education Day</p>
+            <p><strong class="text-white">Office:</strong> First Education Minister of Independent India</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-5 text-stone-700 leading-relaxed text-base">
+          <p>
+            Maulana Abul Kalam Azad was a distinguished Islamic scholar, freedom fighter, political thinker, writer, and educationist. He was one of the most influential leaders of India's independence movement and a strong advocate of composite nationalism, secularism, and national integration. He promoted the values of unity, religious tolerance, humanism, and peaceful coexistence.
+          </p>
+          <p>
+            His intellectual contributions covered various fields, including Quranic exegesis, philosophy, theology, and Islamic thought. Proficient in several languages—including Arabic, Persian, Urdu, English, Hindi, and Bengali—he was widely respected for his scholarship, writings, and debating abilities.
+          </p>
+          <p>
+            Although widely remembered as a great leader of India's freedom movement, Maulana Azad also holds an important place in Indian political thought. He strongly opposed the Partition of India and believed in the shared cultural and historical heritage of its people. Following independence, he became the first Education Minister of independent India and played a significant role in developing the country's modern education system and promoting educational and cultural institutions.
+          </p>
+          <p>
+            In recognition of his outstanding contributions, he was posthumously awarded the <strong>Bharat Ratna in 1992</strong>. His birth anniversary, <strong>11 November</strong>, is celebrated across India as <strong>National Education Day</strong>. The Maulana Azad Humanitarian Research Foundation (MAHRF) seeks to preserve and promote his intellectual legacy through research, publications, seminars, and academic discussions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Board of Trustees -->
+  <section id="trustees" class="py-16 sm:py-20 bg-stone-50 border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-amber-700 font-semibold text-sm uppercase tracking-wider">Leadership</span>
+        <h2 class="font-serif text-3xl font-bold text-stone-900 mt-1">Board of Trustees</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-1">CEO / President</p>
+          <h3 class="font-serif text-lg font-bold text-stone-900">Dr. Mohd. Anzar Alam</h3>
+          <p class="text-sm text-stone-500 mt-1">Ph.D. (Settlor)</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-1">Vice President</p>
+          <h3 class="font-serif text-lg font-bold text-stone-900">Dr. Mohd. Murtaza</h3>
+          <p class="text-sm text-stone-500 mt-1">Ph.D.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-1">Secretary</p>
+          <h3 class="font-serif text-lg font-bold text-stone-900">Bushra Ashraf</h3>
+          <p class="text-sm text-stone-500 mt-1">Trustee</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-1">Joint Secretary</p>
+          <h3 class="font-serif text-lg font-bold text-stone-900">Intezar Ahmad</h3>
+          <p class="text-sm text-stone-500 mt-1">B.A.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-amber-700 mb-1">Trustee</p>
+          <h3 class="font-serif text-lg font-bold text-stone-900">Shabana Begum</h3>
+          <p class="text-sm text-stone-500 mt-1">Member, Board of Trustees</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 sm:py-20 bg-emerald-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-10">
+        <div>
+          <span class="text-amber-300 font-semibold text-sm uppercase tracking-wider">Get in Touch</span>
+          <h2 class="font-serif text-3xl font-bold mt-1 mb-6">Contact Information</h2>
+          <div class="space-y-4 text-emerald-100 text-sm sm:text-base">
+            <p>
+              <strong class="text-white block">CEO:</strong>
+              Dr. Mohd. Anzar Alam (<a href="mailto:drmdanzaralam12@gmail.com" class="underline hover:text-amber-300">drmdanzaralam12@gmail.com</a>)
+            </p>
+            <p>
+              <strong class="text-white block">Contact Office:</strong>
+              Q-18, Batla House, Jamia Nagar, Okhla, New Delhi – 110025
+            </p>
+            <p>
+              <strong class="text-white block">Registered Trust Address:</strong>
+              R-38, Near Hari Masjid, Joga Bai Extn., Okhla, New Delhi – 110025
+            </p>
+            <p>
+              <strong class="text-white block">Mobile Numbers:</strong>
+              <a href="tel:+919540300508" class="hover:text-amber-300">9540300508</a> /
+              <a href="tel:+919958239101" class="hover:text-amber-300">9958239101</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-emerald-950/60 p-8 rounded-2xl border border-emerald-700/60">
+          <h3 class="font-serif text-xl font-bold text-amber-300 mb-4">Official Email &amp; Web</h3>
+          <div class="space-y-3 text-sm text-emerald-100">
+            <p><strong class="text-white">Email:</strong> <a href="mailto:mahrf.org@gmail.com" class="underline hover:text-amber-300">mahrf.org@gmail.com</a></p>
+            <p><strong class="text-white">Alternate Email:</strong> <a href="mailto:maulanaazadhrf@gmail.com" class="underline hover:text-amber-300">maulanaazadhrf@gmail.com</a></p>
+            <p><strong class="text-white">Website:</strong> www.mahrf.com</p>
+          </div>
+          <p class="text-xs text-emerald-300/80 mt-6 pt-4 border-t border-emerald-800">
+            Note: For academic submissions to "Discourse", please include your name, institutional affiliation, and abstract in your email subject line.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-stone-950 text-stone-400 py-6 text-center text-xs">
+    <div class="max-w-7xl mx-auto px-4">
+      <p>&copy; <span id="year"></span> Maulana Azad Humanitarian Research Foundation (MAHRF). All rights reserved.</p>
+      <p class="mt-1 text-stone-500">Public Charitable Trust • New Delhi, India</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
